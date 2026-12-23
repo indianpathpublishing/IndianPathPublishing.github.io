@@ -102,8 +102,10 @@
         color: white;
         border: none;
         font-size: 24px;
-        cursor: pointer;
         transition: background-color 0.2s;
+        /* Flexbox for perfect horizontal and vertical centering */
+        display: inline-flex;
+        text-align: center;
         justify-content: center; /* Centers horizontally */
         align-items: center;     /* Centers vertically */
       }
@@ -138,7 +140,7 @@
   </head>
 
   <body>
-    <!-- Company name and company logo -->
+    <!-- Company name and company logo next to each other-->
     <div class="w3-content">
       <div class="brand-container">
         <div class="text-group">
@@ -173,31 +175,32 @@
           </a>
           <div class="text-group">
             <h1>No Experience Needed</h1>
-            <button class="circle-btn">Free</button>
             <h5 style="margin-top: 0;">Getting your first interview in the video games industry</h5>
+            <button class="circle-btn">Free</button>
             <h3>You can't get the job without experience, but you can't get experience without the job.</h3>
-            <h3>If the experience paradox is preventing you from getting an interview
+            <h3>If this paradox is preventing you from getting an interview
               in the video games industry, you need to read this book.</h3>
             <h3>It explains what recruiters really mean when they say you don't
               have enough experience and gives you detailed information on how to get around it.</h3>
-            <h3>After reading this book you will be able to make changes to your letter, resume
-              and portfolio to work around your lack of experience, and get that interview.</h3>
-            </div>
+            <h3>After reading this book you will be able to change how you present yourself
+              to recruiters to work around your lack of experience, and get that interview.</h3>
           </div>
-          <hr>
         </div>
+        <hr>
+      </div>
 
-        <div class="w3-content">
-          <div class="book-container">
-            <a href="https://www.smashwords.com/books/view/574126" target="_blank" rel="noopener noreferrer">
-              <img src="images/Cover_10 things.png" alt="Book cover: 10 Things" class="book-cover">
-            </a>
-            <div class="text-group">
-              <h1>10 Things You Should Know About ...</h1>
-              <button class="circle-btn">Free</button>
-              <h5 style="margin-top: 0;">Getting your first interview in the video games industry</h5>
-              <h3>What if the irritating behaviour of your co-workers and managers wasn't due
-                to difficult personalities or incompetence? </h3>
+
+      <div class="w3-content">
+        <div class="book-container">
+          <a href="https://www.smashwords.com/books/view/574126" target="_blank" rel="noopener noreferrer">
+            <img src="images/Cover_10 things.png" alt="Book cover: 10 Things" class="book-cover">
+          </a>
+          <div class="text-group">
+            <h1>10 Things You Should Know About ...</h1>
+            <h5 style="margin-top: 0;">Getting your first interview in the video games industry</h5>
+            <button class="circle-btn">Free</button>
+            <h3>What if the irritating behaviour of your co-workers and managers wasn't due
+              to difficult personalities or incompetence? </h3>
             <h3>We develop preferences and behaviours in response to the development stories and
               traumas we lived through in our careers - they become part of our personality,
               define what kind of team member we are and affect our work with others. </h3>
@@ -218,8 +221,8 @@
             <img src="images/book placeholder.png" alt="Book" class="book-cover">
             <div class="text-group">
               <h1>The Ghosts You Cannot See</h1>
-              <button class="circle-btn">$</button>
               <h5 style="margin-top: 0;">A prehistoric thriller</h5>
+              <button class="circle-btn">$</button>
               <h3>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
                 tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
                 quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
@@ -247,7 +250,7 @@
       </div>
     </div>
 
-    <!-- Section for the CONTACT information-->
+    <!-- Section for the CONTACT US information
     <div id="contact">
       <div class="w3-content">
         <div class="book-container">
@@ -260,7 +263,32 @@
         </div>
         <hr>
       </div>
+    </div>-->
+
+
+    <div id="contact">
+      <div class="w3-content">
+        <h1>Contact Us</h1>
+        <h3><em>LetsTalk@IndianPathPublishing.com</em></h3>
+        <div class="book-container">
+          <img src="images/bluesky logo.png" alt="Bluesky logo" style="width: auto; height: 50px;">
+          <div class="text-group">
+            <h3>Bluesky </h3>
+          </div>
+        </div>
+
+        <div class="book-container">
+          <img src="images/instagram logo.jpg" alt="Instagram logo" style="width: auto; height: 50px;">
+          <div class="text-group">
+            <h3>Instagram </h3>
+          </div>
+        </div>
+        <hr>
+      </div>
     </div>
+
+
+
 
     <!-- Displays footer on a single line, aligned left and right right under the image -->
     <div id="contact">
