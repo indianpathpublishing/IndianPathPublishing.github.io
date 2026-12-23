@@ -20,14 +20,21 @@
       h1 {font-family: "Calibri", Courier, sans-serif; color:#585551; font-size:35px; font-weight:normal; margin-bottom:0px}
       /* h2 Button text: white */
       h2 {font-family: "Calibri", Helvetica, sans-serif; color:#FFFFFF; font-size:25px; font-weight:normal;}
-      /* h3: Main text: black */
-      h3 {font-family: "Calibri", Helvetica, sans-serif; color:#00000; font-size:20px;  font-weight:normal;}
+      /* h3: Main text: grey */
+      h3 {font-family: "Calibri", Helvetica, sans-serif; color:#848079; font-size:20px;  font-weight:normal;}
       /* h4: Small text for footer information: green and serif  */
       h4 {font-family: "Georgia", Courier, serif; color:#45BA01; font-size:15px; font-weight:normal;}
       /* h5: Small text for menu: grey and serif  */
       h5 {font-family: "Georgia", Courier, serif; color:#848079; font-size:15px; font-weight:normal;}
 
-      /* Style the image */
+      /* To display text on a single line that is both left-aligned and right-aligned */
+      .split-line {
+          display: flex;
+          justify-content: space-between;
+          margin: 0 190px;
+        }
+
+      /* Style the background image */
       .center-img {
           display: block;
           margin: 0 auto;
@@ -35,13 +42,6 @@
           height: auto;
           transform: scale(0.999);
           transform-origin: top left;
-        }
-
-      /* To display text on a single line that is both left-aligned and right-aligned */
-      .split-line {
-          display: flex;
-          justify-content: space-between;
-          margin: 0 190px;
         }
 
         /* To display logo to the right of the header text */
@@ -63,7 +63,7 @@
           width: auto;            /* Keeps the logo's aspect ratio intact */
         }
 
-        /* Buttons over the image*/
+        /* Buttons over the background image*/
         .button-group {
           position: absolute;
           top: 80%;
@@ -83,24 +83,62 @@
           font-family: "Calibri", Helvetica, sans-serif;
           font-size:30px;
           font-weight:normal;
+          /* Flexbox for perfect horizontal and vertical centering */
+          display: inline-flex;
+          text-align: center;
+          justify-content: center; /* Centers horizontally */
+          align-items: center;     /* Centers vertically */
         }
 
-        .image-container {
-          position: relative;
-          display: inline-block; /* Shrinks container to fit image width */
+        /* Round buttons over the book covers*/
+      .circle-btn {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%; /* Turns the square into a circle */
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #2E7C01;
+        color: white;
+        border: none;
+        font-size: 24px;
+        cursor: pointer;
+        transition: background-color 0.2s;
+        justify-content: center; /* Centers horizontally */
+        align-items: center;     /* Centers vertically */
+      }
+
+      /* To display book covers to the left of the book title */
+      .book-container {
+          display: flex;          /* Aligns items side-by-side */
+        /*   align-items: center;    Vertically centers the logo with the two lines of text */
+          gap: 25px;              /* Adds space between the text and the logo */
+          margin-left:auto;
+          margin-right:auto;
         }
 
-        .image-container img {
-          display: block; /* Removes extra space below the image */
-          max-width: 100%;
-          height: auto;
-        }
+
+      .book-cover {
+        height: 200px;           /* Adjust size as needed */
+        width: auto;            /* Keeps the logo's aspect ratio intact */
+      }
+
+      .image-container {
+        position: relative;
+        display: inline-block; /* Shrinks container to fit image width */
+      }
+
+      .image-container img {
+        display: block; /* Removes extra space below the image */
+        max-width: 100%;
+        height: auto;
+      }
 
     </style>
   </head>
 
   <body>
-
+    <!-- Company name and company logo -->
     <div class="w3-content">
       <div class="brand-container">
         <div class="text-group">
@@ -112,25 +150,123 @@
       <hr>
     </div>
 
+    <!-- Background image and buttons -->
     <div class="w3-content">
       <div class="image-container">
         <img src="images\Lunenburg.jpg" alt="Lunenburg, NS" class="center-img">
         <hr>
         <div class="button-group">
-          <button class="btn">Free books</button>
-          <button class="btn">Books</button>
-          <button class="btn">About</button>
-          <button class="btn">Contact</button>
+          <a href="#free-books" style="text-decoration: none;" class="btn">Free books</a>
+          <a href="#books" style="text-decoration: none;" class="btn">Books</a>
+          <a href="#about" style="text-decoration: none;" class="btn">About</a>
+          <a href="#contact" style="text-decoration: none;" class="btn">Contact</a>
         </div>
       </div>
     </div>
 
+    <!-- Section for the FREE BOOKS -->
+    <div id="free-books">
+      <div class="w3-content">
+        <div class="book-container">
+          <a href="https://www.smashwords.com/books/view/574128" target="_blank" rel="noopener noreferrer">
+            <img src="images/Cover_No experience.png" alt="Book cover: No Experience Needed" class="book-cover">
+          </a>
+          <div class="text-group">
+            <h1>No Experience Needed</h1>
+            <button class="circle-btn">Free</button>
+            <h5 style="margin-top: 0;">Getting your first interview in the video games industry</h5>
+            <h3>You can't get the job without experience, but you can't get experience without the job.</h3>
+            <h3>If the experience paradox is preventing you from getting an interview
+              in the video games industry, you need to read this book.</h3>
+            <h3>It explains what recruiters really mean when they say you don't
+              have enough experience and gives you detailed information on how to get around it.</h3>
+            <h3>After reading this book you will be able to make changes to your letter, resume
+              and portfolio to work around your lack of experience, and get that interview.</h3>
+            </div>
+          </div>
+          <hr>
+        </div>
 
+        <div class="w3-content">
+          <div class="book-container">
+            <a href="https://www.smashwords.com/books/view/574126" target="_blank" rel="noopener noreferrer">
+              <img src="images/Cover_10 things.png" alt="Book cover: 10 Things" class="book-cover">
+            </a>
+            <div class="text-group">
+              <h1>10 Things You Should Know About ...</h1>
+              <button class="circle-btn">Free</button>
+              <h5 style="margin-top: 0;">Getting your first interview in the video games industry</h5>
+              <h3>What if the irritating behaviour of your co-workers and managers wasn't due
+                to difficult personalities or incompetence? </h3>
+            <h3>We develop preferences and behaviours in response to the development stories and
+              traumas we lived through in our careers - they become part of our personality,
+              define what kind of team member we are and affect our work with others. </h3>
+            <h3>Prepared with artists, audio designers, game designers, leads, producers,
+              programmers, and QA this book exposes what they wish others would know about their job:
+              by understanding what others think we can create signature working practices that make
+              the most of everyone and become that person who can get people to do things no one else can.</h3>
+          </div>
+        </div>
+        <hr>
+      </div>
+    </div>
+
+      <!-- Section for the PAID BOOKS -->
+      <div id="books">
+        <div class="w3-content">
+          <div class="book-container">
+            <img src="images/book placeholder.png" alt="Book" class="book-cover">
+            <div class="text-group">
+              <h1>The Ghosts You Cannot See</h1>
+              <button class="circle-btn">$</button>
+              <h5 style="margin-top: 0;">A prehistoric thriller</h5>
+              <h3>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+                quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore
+                eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident,
+                sunt in culpa qui officia deserunt mollit anim id est laborum.</h3>
+            </div>
+          </div>
+          <hr>
+        </div>
+      </div>
+
+      <!-- Section for ABOUT -->
+      <div id="about">
+        <div class="w3-content">
+          <div class="book-container">
+            <div class="text-group">
+              <h1>About Indian Path Publishing</h1>
+              <h3>We publish and distribute books on team and project management that are relevant for
+                the video games industry. We aim to publish one book per month for a year, starting September 2015. </h3>
+              <h3>If you have a book or a manuscript that you would like Indian Path Publishing to publish, email us.</h3>
+            </div>
+        </div>
+        <hr>
+      </div>
+    </div>
+
+    <!-- Section for the CONTACT information-->
+    <div id="contact">
+      <div class="w3-content">
+        <div class="book-container">
+          <div class="text-group">
+            <h1>Contact Us</h1>
+            <h3><em>LetsTalk@IndianPathPublishing.com</em></h3>
+            <h3>Bluesky </h3>
+            <h3>Instagram </h3>
+          </div>
+        </div>
+        <hr>
+      </div>
+    </div>
 
     <!-- Displays footer on a single line, aligned left and right right under the image -->
-    <div class="split-line">
-      <h5 style="margin-top: 0;">LetsTalk@IndianPathPublishing.com</h5>
-      <h5 style="margin-top: 0;">©2015 Indian Path Publishing</h5>
+    <div id="contact">
+      <div class="w3-content">
+        <h5 style="margin-top: 0; text-align: right;">©2015 Indian Path Publishing</h5>
+      </div>
     </div>
 
   </body>
