@@ -1,28 +1,137 @@
 <!DOCTYPE html>
-<html>
-  <title>Indian Path Publishing</title>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="indianpathpublishing.css">
-  <link rel="shortcut icon" type="image/x-icon" href="images/favicon.ico">
+<html lang="en">
+  <head>
+    <title>Indian Path Publishing</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="indianpathpublishing.css">
 
-<head>
-  <style>
-    body {font-family: "Times New Roman", Georgia, Serif;}
-    h1, h2, h3, h4, h5{
-      font-family: "Playfair Display";
-      letter-spacing: 5px;}
-    h6{
-      font-family:"Roboto", Georgia, sans-serif;
-      margin:10px 0;
-      letter-spacing: 2px;}
-  </style>
-</head>
+    <!-- 1. Link the Open Sans font from Google Fonts - CANT GET THIS TO WORK-->
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet"> -->
 
-<body>
-  <h1 class="w3-center w3-display-middle">Future site of Indian Path Publishing</h1>
-</body>
+    <style>
+      * {box-sizing: border-box;}
+      body {font-family: "Calibri", Helvetica, sans-serif; color:#000000; font-size:35px; font-weight:normal;}
+      /* h1: Title text: near black*/
+      h1 {font-family: "Calibri", Courier, sans-serif; color:#585551; font-size:35px; font-weight:normal; margin-bottom:0px}
+      /* h2 Button text: white */
+      h2 {font-family: "Calibri", Helvetica, sans-serif; color:#FFFFFF; font-size:25px; font-weight:normal;}
+      /* h3: Main text: black */
+      h3 {font-family: "Calibri", Helvetica, sans-serif; color:#00000; font-size:20px;  font-weight:normal;}
+      /* h4: Small text for footer information: green and serif  */
+      h4 {font-family: "Georgia", Courier, serif; color:#45BA01; font-size:15px; font-weight:normal;}
+      /* h5: Small text for menu: grey and serif  */
+      h5 {font-family: "Georgia", Courier, serif; color:#848079; font-size:15px; font-weight:normal;}
+
+      /* Style the image */
+      .center-img {
+          display: block;
+          margin: 0 auto;
+          max-width: 100%;
+          height: auto;
+          transform: scale(0.999);
+          transform-origin: top left;
+        }
+
+      /* To display text on a single line that is both left-aligned and right-aligned */
+      .split-line {
+          display: flex;
+          justify-content: space-between;
+          margin: 0 190px;
+        }
+
+        /* To display logo to the right of the header text */
+      .brand-container {
+          display: flex;          /* Aligns items side-by-side */
+          align-items: center;    /* Vertically centers the logo with the two lines of text */
+          gap: 25px;              /* Adds space between the text and the logo */
+          margin-left:auto;
+          margin-right:auto;
+        }
+
+        .text-group h1,
+        .text-group p {
+          margin: 90;           /* Removes default browser spacing for cleaner alignment */
+        }
+
+        .brand-logo {
+          height: 90px;           /* Adjust size as needed */
+          width: auto;            /* Keeps the logo's aspect ratio intact */
+        }
+
+        /* Buttons over the image*/
+        .button-group {
+          position: absolute;
+          top: 80%;
+          left: 49.99%;
+          transform: translate(-50%, -50%); /* Centers the group */
+          display: flex;
+          gap: 15.5px; /* Space between buttons */
+        }
+
+        .btn {
+          padding: 10px 20px;
+          background-color:#2E7C01 ;
+          color: white;
+          border: none;
+          cursor: pointer;
+          width: 233px; /* Sets an exact fixed width */
+          font-family: "Calibri", Helvetica, sans-serif;
+          font-size:30px;
+          font-weight:normal;
+        }
+
+        .image-container {
+          position: relative;
+          display: inline-block; /* Shrinks container to fit image width */
+        }
+
+        .image-container img {
+          display: block; /* Removes extra space below the image */
+          max-width: 100%;
+          height: auto;
+        }
+
+    </style>
+  </head>
+
+  <body>
+
+    <div class="w3-content">
+      <div class="brand-container">
+        <div class="text-group">
+          <h1>Indian Path Publishing</h1>
+          <h5 style="margin-top: 0;">Independent ebook publisher</h5>
+        </div>
+        <img src="images/Indian Path Publishing_v2_grey.png" alt="Company Logo" class="brand-logo">
+      </div>
+      <hr>
+    </div>
+
+    <div class="w3-content">
+      <div class="image-container">
+        <img src="images\lunenburg.jpg" alt="Lunenburg, NS" class="center-img">
+        <hr>
+        <div class="button-group">
+          <button class="btn">Free books</button>
+          <button class="btn">Books</button>
+          <button class="btn">About</button>
+          <button class="btn">Contact</button>
+        </div>
+      </div>
+    </div>
+
+
+
+    <!-- Displays footer on a single line, aligned left and right right under the image -->
+    <div class="split-line">
+      <h5 style="margin-top: 0;">LetsTalk@IndianPathPublishing.com</h5>
+      <h5 style="margin-top: 0;">©2015 Indian Path Publishing</h5>
+    </div>
+
+  </body>
 </html>
